@@ -33,7 +33,7 @@ dev = [
     "poethepoet",
     "pyrefly>=1.1.1",
 ]
-freeze = ["pyinstaller>=6,<7"]
+freeze = ["pyinstaller>=6.22.0,<7"]
 
 [tool.poe.tasks]
 lint = "uvx ruff@0.15.16 check ."
